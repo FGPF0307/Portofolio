@@ -56,6 +56,26 @@ const projects = [
 
   {
     number: "04",
+    title: "Marga Mulya Village Website",
+    status: "done",
+    category: "Web App",
+    description:
+      "A village website with an admin CMS, built by Team EmpatTrio for the IIT Challenge 2026 (Ecoquest Web). Competition results pending.",
+    tech: ["Laravel", "PHP", "MySQL", "Blade"],
+    color: "yellow",
+    details:
+      "Built for the Indonesia Innovative Technology (IIT) Challenge 2026, Ecoquest Web, as Team EmpatTrio. The task was to design and develop a village website with a Content Management System (CMS) for Desa Marga Mulya. The site has a public portal and an admin panel that village staff use to manage the content. Competition results are still pending.",
+    features: [
+      "Public portal: profile, government, news, gallery, and infographics",
+      "Village potential, local businesses (UMKM), and facilities",
+      "Public services, complaints, and budget transparency",
+      "Admin CMS for managing all content",
+    ],
+    github: "https://github.com/FGPF0307/LombaEcoquest_EmpatTrio",
+  },
+
+  {
+    number: "05",
     title: "Fit Arena",
     status: "done",
     category: "Mobile App",
@@ -76,7 +96,7 @@ const projects = [
   },
 
   {
-    number: "05",
+    number: "06",
     title: "DineAndGo",
     status: "done",
     category: "Mobile App",
@@ -93,7 +113,7 @@ const projects = [
       "Reservation management",
       "Redis-based concurrency locking",
     ],
-    github: "#",
+    github: "https://github.com/FGPF0307/DineEatFIX",
   },
 ];
 
@@ -138,7 +158,7 @@ function ProjectsSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          QUEST 03 / PROJECTS
+          Projects
         </motion.div>
 
         <div className="quest-tabs" role="tablist" aria-label="Filter projects">
@@ -392,6 +412,7 @@ function ProjectsSection() {
           </motion.div>
         )}
       </AnimatePresence>
+
     </section>
   );
 }

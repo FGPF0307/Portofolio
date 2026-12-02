@@ -1,21 +1,16 @@
 import { motion } from "framer-motion";
 import { ArrowUpRight, Download } from "lucide-react";
 import "./App.css";
-import "./game.css";
+import "./minimal.css";
 import AboutSection from "./components/AboutSection";
 import SkillsSection from "./components/SkillsSection";
 import ProjectsSection from "./components/ProjectsSection";
 import ContactSection from "./components/ContactSection";
-import { Hud, RoleRotator, Marquee, SoundToggle, LoadingScreen, Konami } from "./components/Extras";
+import { RoleRotator } from "./components/Extras";
 
 function App() {
   return (
     <div className="app">
-      <Hud />
-      <SoundToggle />
-      <LoadingScreen />
-      <Konami />
-
       {/* ================= NAVBAR ================= */}
       <nav className="navbar">
 
@@ -27,7 +22,7 @@ function App() {
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
-          <a href="/CV-Farrel.pdf" download>CV</a>
+          <a href="/CV%20Farrel%20Terbaru.pdf" download="CV-Farrel-Ganendra.pdf">CV</a>
         </div>
 
         <a href="#contact" className="nav-contact">
@@ -45,16 +40,6 @@ function App() {
 
           {/* LEFT SIDE */}
           <div className="hero-content">
-
-            <motion.div
-              className="small-label"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6 }}
-            >
-              ▶ PRESS START · PLAYER 1
-            </motion.div>
-
 
             <motion.h1
               initial={{ opacity: 0, y: 40 }}
@@ -108,8 +93,8 @@ function App() {
               </a>
 
               <a
-                href="/CV-Farrel.pdf"
-                download
+                href="/CV%20Farrel%20Terbaru.pdf"
+                download="CV-Farrel-Ganendra.pdf"
                 className="secondary-button"
               >
                 <Download size={16} />
@@ -125,27 +110,15 @@ function App() {
           <motion.div
             className="hero-visual"
 
-            initial={{
-              opacity: 0,
-              scale: 0.8,
-              rotate: 3
-            }}
+            initial={{ opacity: 0, y: 24 }}
 
-            animate={{
-              opacity: 1,
-              scale: 1,
-              rotate: -2
-            }}
+            animate={{ opacity: 1, y: 0 }}
 
             transition={{
               duration: 1,
               delay: 0.3
             }}
           >
-
-            {/* Tape */}
-            <div className="tape tape-top"></div>
-
 
             {/* Photo */}
             <div className="photo-card">
@@ -157,65 +130,16 @@ function App() {
                   alt="Farrel"
                   onError={(e) => e.currentTarget.remove()}
                 />
-                PLAYER
-                <br />
-                ONE
+                Photo
               </div>
 
-              <div className="photo-caption">
-                LV.1 · ready!
-              </div>
 
             </div>
-
-
-            {/* Yellow Sticky Note */}
-            <motion.div
-              className="sticky-note note-yellow"
-
-              animate={{
-                rotate: [-3, 1, -3],
-                y: [0, -5, 0],
-              }}
-
-              transition={{
-                duration: 4,
-                repeat: Infinity,
-                ease: "easeInOut",
-              }}
-            >
-              +10 XP
-              <br />
-              Keep Learning
-            </motion.div>
-
-
-            {/* Green Sticky Note */}
-            <motion.div
-              className="sticky-note note-green"
-
-              animate={{
-                rotate: [3, -1, 3],
-                y: [0, 6, 0],
-              }}
-
-              transition={{
-                duration: 5,
-                repeat: Infinity,
-                ease: "easeInOut",
-              }}
-            >
-              Build
-              <br />
-              New Quest!
-            </motion.div>
 
           </motion.div>
 
         </section>
 
-
-        <Marquee />
 
         {/* ================= QUICK INTRO ================= */}
         <section className="quick-intro">

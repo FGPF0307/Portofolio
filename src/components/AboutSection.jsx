@@ -12,13 +12,13 @@ function AboutSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          QUEST 01 / ABOUT ME
+          About
         </motion.div>
 
         <motion.div
           className="about-arrow"
-          initial={{ opacity: 0, rotate: -20 }}
-          whileInView={{ opacity: 1, rotate: 0 }}
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
@@ -60,8 +60,8 @@ function AboutSection() {
         <div className="about-side">
           <motion.div
             className="about-note note-one"
-            initial={{ opacity: 0, rotate: -8, scale: 0.8 }}
-            whileInView={{ opacity: 1, rotate: -4, scale: 1 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.2 }}
           >
@@ -74,8 +74,8 @@ function AboutSection() {
 
           <motion.div
             className="about-note note-two"
-            initial={{ opacity: 0, rotate: 8, scale: 0.8 }}
-            whileInView={{ opacity: 1, rotate: 4, scale: 1 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.35 }}
           >
@@ -88,8 +88,8 @@ function AboutSection() {
 
           <motion.div
             className="about-note note-three"
-            initial={{ opacity: 0, rotate: -5, scale: 0.8 }}
-            whileInView={{ opacity: 1, rotate: -2, scale: 1 }}
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.6, delay: 0.5 }}
           >
@@ -124,6 +124,7 @@ function AboutSection() {
   <span>Projects Built</span>
 </div>
       </motion.div>
+
     </section>
   );
 }

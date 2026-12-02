@@ -85,7 +85,7 @@ function SkillsSection() {
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
         >
-          QUEST 02 / SKILLS
+          Skills
         </motion.div>
 
         <motion.p
@@ -112,8 +112,8 @@ function SkillsSection() {
 
         <motion.div
           className="skills-doodle"
-          initial={{ opacity: 0, rotate: -20 }}
-          whileInView={{ opacity: 1, rotate: 0 }}
+          initial={{ opacity: 0 }}
+          whileInView={{ opacity: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6, delay: 0.3 }}
         >
@@ -132,12 +132,10 @@ function SkillsSection() {
               initial={{
                 opacity: 0,
                 y: 50,
-                rotate: index % 2 === 0 ? -2 : 2,
               }}
               whileInView={{
                 opacity: 1,
                 y: 0,
-                rotate: index % 2 === 0 ? -1 : 1,
               }}
               viewport={{ once: true }}
               transition={{
@@ -146,7 +144,6 @@ function SkillsSection() {
               }}
               whileHover={{
                 y: -8,
-                rotate: 0,
                 scale: 1.02,
               }}
             >
@@ -188,6 +185,7 @@ function SkillsSection() {
         </p>
         <span>✦</span>
       </motion.div>
+
     </section>
   );
 }

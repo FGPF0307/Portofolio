@@ -1,4 +1,5 @@
 import { motion } from "framer-motion";
+import { Download } from "lucide-react";
 
 function ContactSection() {
   return (
@@ -8,7 +9,7 @@ function ContactSection() {
       <div className="contact-header">
 
         <div className="section-number">
-          QUEST 04 / CONTACT
+          Contact
         </div>
 
         <div className="contact-doodle">
@@ -45,12 +46,23 @@ function ContactSection() {
             or simply want to say hello, feel free to reach out.
           </p>
 
-          <a
-            href="mailto:farrelfadia3@gmail.com"
-            className="contact-email"
-          >
-            farrelfadia3@gmail.com ↗
-          </a>
+          <div className="contact-actions">
+            <a
+              href="mailto:farrelfadia3@gmail.com"
+              className="contact-email"
+            >
+              farrelfadia3@gmail.com ↗
+            </a>
+
+            <a
+              href="/CV%20Farrel%20Terbaru.pdf"
+              download="CV-Farrel-Ganendra.pdf"
+              className="contact-cv"
+            >
+              <Download size={16} />
+              Download CV
+            </a>
+          </div>
 
         </motion.div>
 
