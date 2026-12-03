@@ -22,7 +22,7 @@ function App() {
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
           <a href="#projects">Projects</a>
-          <a href="/CV%20Farrel%20Terbaru.pdf" download="CV-Farrel-Ganendra.pdf">CV</a>
+          <a href="/Farrel%20Ganendra%20P.%20F.%20CV.pdf" download="CV-Farrel-Ganendra.pdf">CV</a>
         </div>
 
         <a href="#contact" className="nav-contact">
@@ -93,7 +93,7 @@ function App() {
               </a>
 
               <a
-                href="/CV%20Farrel%20Terbaru.pdf"
+                href="/Farrel%20Ganendra%20P.%20F.%20CV.pdf"
                 download="CV-Farrel-Ganendra.pdf"
                 className="secondary-button"
               >

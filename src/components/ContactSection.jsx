@@ -55,7 +55,7 @@ function ContactSection() {
             </a>
 
             <a
-              href="/CV%20Farrel%20Terbaru.pdf"
+              href="/Farrel%20Ganendra%20P.%20F.%20CV.pdf"
               download="CV-Farrel-Ganendra.pdf"
               className="contact-cv"
             >
